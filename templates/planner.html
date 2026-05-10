@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Traveloop AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='travel.css') }}">
+
+</head>
+
+<body>
+
+<div class="hero">
+
+    <div class="overlay">
+
+        <div class="container">
+
+            <h1>Traveloop AI</h1>
+
+            <p class="subtitle">
+                Smart AI Travel Planner for Modern Explorers
+            </p>
+
+          <form action="/planner" method="POST">
+
+                <input type="text"
+                name="trip_name"
+                placeholder="Trip Name"
+                required>
+
+                <input type="text"
+                name="destination"
+                placeholder="Destination"
+                required>
+
+                <input type="number"
+                name="days"
+                placeholder="Number of Days"
+                required>
+
+                <input type="number"
+                name="budget"
+                placeholder="Budget"
+                required>
+
+                <input type="text"
+                name="interests"
+                placeholder="Adventure, Food, Beach..."
+                required>
+
+                <button type="submit">
+                    Generate AI Trip
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+{% if result %}
+
+<div class="result-box">
+
+    <h2>Your AI Travel Plan</h2>
+
+    <pre>{{ result }}</pre>
+
+</div>
+
+{% endif %}
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+Traveloop AI is an intelligent travel planner web application that generates personalized day-wise travel itineraries using AI. Users can enter trip details like destination, budget, duration, and interests, and the system generates a complete travel plan instantly.
